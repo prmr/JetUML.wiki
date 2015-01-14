@@ -7,6 +7,7 @@ _**Smaller**_
 * Drag objects to manually resize them  
 * Theme options  
 * Have "turn aggregation into attribute" and "turn attribute into aggregation" contextual options  
+* Include something like the black boxes from logisim to do iterative diagrams
 
 _**Larger**_  
 * Implement the diagram bar in floating or snappable windows (see pre-ribbon Paint)  
