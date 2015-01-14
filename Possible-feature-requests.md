@@ -5,7 +5,6 @@ _**Smaller**_
       1. Possibly not necessary given copy/pasting of lines and using notes  
 * Drag classes from diagram bar into main window to place them  
 * Drag objects to manually resize them  
-* Theme options  
 * Have "turn aggregation into attribute" and "turn attribute into aggregation" contextual options  
 * Include something like the black boxes from logisim to do iterative diagrams
 
