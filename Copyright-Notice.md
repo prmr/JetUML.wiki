@@ -2,9 +2,10 @@ Copyright Notice:
 
 ```
 /*
- * Violet - A program for editing UML diagrams.
- *
- * Copyright (C) 2002 Cay S. Horstmann (http://horstmann.com)
+ * Violetta - A program for editing UML diagrams.
+ * 
+ * Copyright (C) 2015 Cay S. Horstmann and the contributors of the 
+ * Violetta project.
  *
  * This program is free software; you can redistribute it and/or modify
  * it under the terms of the GNU General Public License as published by
