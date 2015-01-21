@@ -1,5 +1,3 @@
-Copyright Notice:
-
 ```
 /*
  * Violetta - A program for editing UML diagrams.
