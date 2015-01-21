@@ -1,2 +1,2 @@
 [[Software Development Process]]
-[Copyright Notice]]
+[[Copyright Notice]]
