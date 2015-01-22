@@ -1,9 +1,9 @@
 ```
 /*
- * Violetta - A program for editing UML diagrams.
+ * JetUML - A program for editing UML diagrams.
  * 
  * Copyright (C) 2015 Cay S. Horstmann and the contributors of the 
- * Violetta project.
+ * JetUML project.
  *
  * This program is free software; you can redistribute it and/or modify
  * it under the terms of the GNU General Public License as published by
