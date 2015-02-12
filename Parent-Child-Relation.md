@@ -2,4 +2,4 @@ This page documents the semantics of the parent-child relation in different diag
 
 ## Class Diagram
 
-- ClassNode -> PackageNode: If Class node is contained in PackageNode
+- ClassNode -> PackageNode: If ClasNode is contained in PackageNode
