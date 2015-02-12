@@ -1,13 +1,13 @@
-This page documents the semantics of the parent-child relation in different diagram types. In all description A->B means A is a child of B
+This page documents the semantics of the parent-child relation in different diagram types. In all description A->B means A is the parent of B. The relation appears to be symmetrical.
 
 ## Class Diagram
 
-- ClassNode -> PackageNode: If ClasNode is contained in PackageNode
-- InterfaceNode -> PackageNode: If InterfaceNode is contained in PackageNode
-- PackageNode1 -> PackageNode2: If PackageNode1 is contained in PackageNode2
+- PackageNode -> ClassNode: If PackageNode contains ClassNode
+- PackageNode -> InterfaceNode: If PackageNode contains InterfaceNode 
+- PackageNode1 -> PackageNode2: If PackageNode1 contains PackageNode2
 
 ## Sequence Diagram
 
-- CallNode1 -> CallNode2: If CallNode2 calls CallNode1 either on the same object or across objects
+- CallNode1 -> CallNode2: If CallNode1 calls CallNode2 either on the same object or across objects
 
 
