@@ -8,6 +8,6 @@ This page documents the semantics of the parent-child relation in different diag
 
 ## Sequence Diagram
 
-- CallNode1 -> CallNode2: If CallNode1 calls CallNode2 either on the same object or across objects
+- CallNode1 -> CallNode2: If CallNode2 calls CallNode1 either on the same object or across objects
 
 
