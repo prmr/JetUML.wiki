@@ -14,4 +14,6 @@ This page documents the semantics of the parent-child relation in different diag
 
 There are no parent-child relations in the state diagram
 
+## Object Diagram
 
+- ObjectNode -> FieldNode: If FieldNode represents a field of ObjectNode
