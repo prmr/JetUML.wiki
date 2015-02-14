@@ -10,4 +10,8 @@ This page documents the semantics of the parent-child relation in different diag
 
 - CallNode1 -> CallNode2: If CallNode1 calls CallNode2 either on the same object or across objects
 
+## State Diagram
+
+There are no parent-child relations in the state diagram
+
 
