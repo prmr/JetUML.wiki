@@ -17,3 +17,5 @@ There are no parent-child relations in the state diagram
 ## Object Diagram
 
 - ObjectNode -> FieldNode: If FieldNode represents a field of ObjectNode
+
+Note that in object diagrams the relation between a FieldNode and its corresponding ObjectNode is also identically captured by the property ObjectNode. There also seems to be no way to go from a field node to its outgoing edges.
