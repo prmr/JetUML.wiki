@@ -14,6 +14,10 @@ This page documents the semantics of the parent-child relation in different diag
 
 There are no parent-child relations in the state diagram
 
+## Use Case Diagram
+
+The children and parent property of `UseCaseNode` objects appears to be unused.
+
 ## Object Diagram
 
 - ObjectNode -> FieldNode: If FieldNode represents a field of ObjectNode
