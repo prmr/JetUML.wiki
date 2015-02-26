@@ -6,9 +6,7 @@
 
 ### Creating a Release
 
-Copied from the TaskNav project, needs editing
-
-In the TaskNav project, releases map 1-to-1 with milestones (at least, for now).
+In the JetUML project, releases map 1-to-1 with milestones (at least, for now).
 
 1. Increment the release number in the pom.xml file.
 2. Make sure all issues are closed and there are no unmerged branches or commits.
@@ -25,7 +23,6 @@ From there, create a new release.
 1. As tag version, enter v<MN>, where <MN> is the Milestone number. For example, for Milestone 0.1, we would have the release tag as v0.1.
 2. In the Release Title field, enter Release <MN>, where <MN> is the Milestone number. See 3, above.
 3. In the description, copy the exact description from the corresponding Milestone (copy the Markdown text).
-4. Do no add any binaries (for now). With Spring these are enormous.
 5. If the Milestone number starts with 0, check the "pre-release" checkbox.
 6. Click the Publish release button.
 7. Navigate to the Milestone description.
