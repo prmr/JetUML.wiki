@@ -22,11 +22,11 @@ On the repository main page, select Releases
 
     From there, create a new release.
 
-    As tag version, enter v<MN>, where <MN> is the Milestone number. For example, for Milestone 0.1, we would have the release tag as v0.1.
-    In the Release Title field, enter Release <MN>, where <MN> is the Milestone number. See 3, above.
-    In the description, copy the exact description from the corresponding Milestone (copy the Markdown text).
-    Do no add any binaries (for now). With Spring these are enormous.
-    If the Milestone number starts with 0, check the "pre-release" checkbox.
-    Click the Publish release button.
-    Navigate to the Milestone description.
-    Click "Close".
+1. As tag version, enter v<MN>, where <MN> is the Milestone number. For example, for Milestone 0.1, we would have the release tag as v0.1.
+2. In the Release Title field, enter Release <MN>, where <MN> is the Milestone number. See 3, above.
+3. In the description, copy the exact description from the corresponding Milestone (copy the Markdown text).
+4. Do no add any binaries (for now). With Spring these are enormous.
+5. If the Milestone number starts with 0, check the "pre-release" checkbox.
+6. Click the Publish release button.
+7. Navigate to the Milestone description.
+8. Click "Close".
