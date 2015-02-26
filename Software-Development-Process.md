@@ -20,7 +20,7 @@ If everything worked:
 
 On the repository main page, select Releases
 
-    From there, create a new release.
+From there, create a new release.
 
 1. As tag version, enter v<MN>, where <MN> is the Milestone number. For example, for Milestone 0.1, we would have the release tag as v0.1.
 2. In the Release Title field, enter Release <MN>, where <MN> is the Milestone number. See 3, above.
