@@ -20,4 +20,4 @@
 4. Cut and paste two nodes connected by an edge. The group should reappear in the top left corner.
 
 ### Package Containment
-1. Add a class to a package, move it around. Issue 
+1. Add a class to a package, move it around. Issue #74
