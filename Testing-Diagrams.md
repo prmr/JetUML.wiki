@@ -21,3 +21,17 @@
 
 ### Package Containment
 1. Add a class to a package, move it around. Issue #74
+
+## Sequence Diagram
+### Basic Nodes and Edge Creation
+1. Create two ImplicitParameterNodes
+2. Try to link them with any kind of edge (not allowed)
+3. Create a CallNode on the left ImplicitParameterNode
+4. Try to link the CallNode to the life line of the right Node with any kind of edge except a CallEdge (not allowed)
+5. Link the callNode with the right life line. Both a CallNode and a CallEdge are created.
+6. Create a self edge on the right CallNode. An inner CallNode is created.
+7. Create a new ImplicitParameterNode
+8. Link the inner CallNode to the ImplicitParameterNode (top box). A "creates" edge should be created.
+9. Add a return edge from the second CallNode to the original CallNode
+10. Add a callEdge from the initial CallNode to the newly created ImplicitParameterNode's life line.
+11. Add a callEdge from the initial CallNode to the newly created ImplicitParameterNode's top box. Issue #
