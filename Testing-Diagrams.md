@@ -34,4 +34,9 @@
 8. Link the inner CallNode to the ImplicitParameterNode (top box). A "creates" edge should be created.
 9. Add a return edge from the second CallNode to the original CallNode
 10. Add a callEdge from the initial CallNode to the newly created ImplicitParameterNode's life line.
-11. Add a callEdge from the initial CallNode to the newly created ImplicitParameterNode's top box. Issue #
+11. Add a callEdge from the initial CallNode to the newly created ImplicitParameterNode's top box. Issue #81
+12. Create a new Sequence Diagram
+13. Create a call edge between the two
+14. Create a note node
+15. Create various note edges by dragging from the note nodes (point nodes are created).
+16. Create a note edge by dragging from ImpliciparameterNodes or Call Nodes (does not work. Should it?) 
