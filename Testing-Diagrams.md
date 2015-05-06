@@ -49,4 +49,4 @@
 
 ### Deletion and Undo
 1. Delete a single implicit parameter node and undo. The node should reappear. Same with cut.
-2. Delete an implicit parameter node with a call node. The call node is not deleted. **Issue #83**
+2. Delete an implicit parameter node with a call node. The call node is deleted.
