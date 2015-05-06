@@ -49,4 +49,5 @@
 
 ### Deletion and Undo
 1. Delete a single implicit parameter node and undo. The node should reappear. Same with cut.
-2. Delete an implicit parameter node with a call node. The call node is deleted.
+2. Delete an implicit parameter node with a call node. The call node is deleted. Undo, the call node is put back. Same with cut.
+3. Delete an edge in a call sequence. The target call node and all their children are deleted. Undo puts it back. Same with cut (doesn't work with cut, **Issue #83**).
