@@ -20,7 +20,7 @@
 4. Cut and paste two nodes connected by an edge. The group should reappear in the top left corner.
 
 ### Package Containment
-1. Add a class to a package, move it around. Issue #74
+1. Add a class to a package, move it around. **Issue #74**
 
 ## Sequence Diagram
 ### Basic Nodes and Edge Creation
@@ -34,7 +34,7 @@
 8. Link the inner CallNode to the ImplicitParameterNode (top box). A "creates" edge should be created.
 9. Add a return edge from the second CallNode to the original CallNode
 10. Add a callEdge from the initial CallNode to the newly created ImplicitParameterNode's life line.
-11. Add a callEdge from the initial CallNode to the newly created ImplicitParameterNode's top box. Issue #81
+11. Add a callEdge from the initial CallNode to the newly created ImplicitParameterNode's top box. **Issue #81**
 12. Create a new Sequence Diagram
 13. Create a call edge between the two
 14. Create a note node
@@ -45,4 +45,4 @@
 1. Create two implicit parameter nodes with a call edge between them.
 2. Select each node one by one and try to move it. Implicit parameter nodes should only move right-left. The left call node should only move up-down. The right call node should not move. The edge should not move.
 3. Select the entire graph.
-4. Move right-to-left. The callnodes move down. This should not happen. Issue #82
+4. Move right-to-left. The callnodes move down. This should not happen. **Issue #82**
