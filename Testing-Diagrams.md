@@ -40,3 +40,8 @@
 14. Create a note node
 15. Create various note edges by dragging from the note nodes (point nodes are created).
 16. Create a note edge by dragging from ImpliciparameterNodes or Call Nodes (does not work. Should it?) 
+
+### Node Movement
+1. Create two implicit parameter nodes with a call edge between them.
+2. Select the entire graph.
+3. Move right-to-left. The callnodes move down. This should not happen. Issue #82
