@@ -67,3 +67,18 @@
 2. Attempt to connect any kind of state node with a note edge. This should transparently not work. **Issue #86**
 3. Create a note edge by starting from the note node. This should create point nodes everywhere including on top of existing nodes.
 4. Create a note edge by starting from state nodes. This should link the actual node, not create a point node. **Issue #87**.
+
+### Node Movement
+1. Move an individual node of any type individually.
+2. Move a section of nodes and edges. Everything should move in sync.
+3. Move a node connected to another node. The edge should redraw accordingly.
+
+### Deletion and Undo
+1. Delete a start node with an attached edge. Both the node and the edge disappear. Undo. Both node and edge reappear. Same with end node. Same with cut.
+2. Delete a state node with an attached edge. Both the node and the edge disappear. Undo. Both node and edge reappear. Same with cut.
+
+### Copy and Paste
+1. Copy a single state node and paste it. A new node should reappear in the top left corner.
+2. Cut a single node and paste it. The node should appear in the top left corner.
+3. Copy and paste two nodes connected by an edge. A new identical group should reappear in the top left corner.
+4. Cut and paste two nodes connected by an edge. The group should reappear in the top left corner.
