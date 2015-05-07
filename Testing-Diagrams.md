@@ -54,3 +54,9 @@
 4. Delete a call node in a multi-node call sequence. All incoming and outgoing edges are recursively remove. Undo puts everything back. Same with cut.
 5. Delete a return edge. Put it back with undo. Same with cut.
 6. Delete a call node with both and incoming edge and a return edge. Undo. **Issue #84** the return edge is not put back.
+
+### Copy and Paste
+1. Copy a single implicit parameter node and paste it. A new node should reappear in the top left corner.
+2. Cut a single implicit parameter node node and paste it. The node should appear in the top left corner.
+3. Copy and paste an implicit parameter node with a call node. A new identical group should reappear in the top left corner.
+4. Copy and paste a sequence diagram graph. The whole thing reappears.
