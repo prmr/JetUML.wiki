@@ -63,3 +63,5 @@
 
 ## State Diagram
 ### Basic Nodes and Edge Creation
+1. Create a state diagram with two state nodes, one start node, one end node, and edges between all of these, including back-and-forth between two states. Label the edges.
+2. Attempt to connect any kind of state node with a note edge. This should transparently not work. **Issue **
