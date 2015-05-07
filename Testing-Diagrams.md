@@ -51,3 +51,6 @@
 1. Delete a single implicit parameter node and undo. The node should reappear. Same with cut.
 2. Delete an implicit parameter node with a call node. The call node is deleted. Undo, the call node is put back. Same with cut.
 3. Delete an edge in a call sequence. The target call node and all their children are deleted. Undo puts it back. Same with cut (doesn't work with cut, **Issue #83**).
+4. Delete a call node in a multi-node call sequence. All incoming and outgoing edges are recursively remove. Undo puts everything back. Same with cut.
+5. Delete a return edge. Put it back with undo. Same with cut.
+6. Delete a call node with both and incoming edge and a return edge. Undo. **Issue 84** the return edge is not put back.
