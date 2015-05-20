@@ -82,3 +82,40 @@
 2. Cut a single node and paste it. The node should appear in the top left corner.
 3. Copy and paste two nodes connected by an edge. A new identical group should reappear in the top left corner.
 4. Cut and paste two nodes connected by an edge. The group should reappear in the top left corner.
+
+## Object Diagram
+### Basic Nodes and Edge Creation
+1. Create a `ObjectNode` and give it a name.
+2. Attempt to create a field edge anywhere except inside an object node. It does not work.
+3. Create two field nodes inside an object node.
+4. Create another object node.
+5. Create a note node.
+6. Try creating a note edge from anywhere to anywhere except linking to a note edge. Doesn't work.
+7. Create a note edge from the note node to anywhere.
+8. Create a note edge from an object node to a node node.
+9. Try to create a note edge from a field node. Does not work.
+10. Create an association edge between object nodes.
+11. Try to create an association edge between an object node and a note node. Doesn't work.
+12. Try to create an object reference to a note node. Does not work.
+13. Create an object reference from a field to the node itself. The value "value" text gets erased and the reference is added.
+14. Create an object reference from the other field to a different object.
+15. Change the property of a field to a boxed value.
+
+### Node Movement
+1. Move an individual node of any type. **Issue #80**.
+2. Move a section of nodes and edges. Everything should move in sync.
+3. Move a node connected to another node. The edge should redraw accordingly.
+
+### Deletion and Undo
+1. Delete a node and undo. The node should reappear. Same with cut.
+2. Delete an edge and undo. The node should reappear. Same with cut.
+3. Delete an edge and node combination and undo. The node and edge should reappear. Same with cut.
+
+### Copy and Paste
+1. Copy a single node and paste it. A new node should reappear in the top left corner.
+2. Cut a single node and paste it. The node should appear in the top left corner.
+3. Copy and paste two nodes connected by an edge. A new identical group should reappear in the top left corner.
+4. Cut and paste two nodes connected by an edge. The group should reappear in the top left corner.
+
+### Package Containment
+1. Add a class to a package, move it around. **Issue #74**
