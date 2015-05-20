@@ -102,20 +102,13 @@
 15. Change the property of a field to a boxed value.
 
 ### Node Movement
-1. Move an individual node of any type. **Issue #80**.
+1. Move an individual node of any type. 
 2. Move a section of nodes and edges. Everything should move in sync.
 3. Move a node connected to another node. The edge should redraw accordingly.
 
 ### Deletion and Undo
-1. Delete a node and undo. The node should reappear. Same with cut.
-2. Delete an edge and undo. The node should reappear. Same with cut.
-3. Delete an edge and node combination and undo. The node and edge should reappear. Same with cut.
+1. Delete a note node and undo. The node should reappear. Same with cut. Same with note node.
+2. Delete a field node and undo. The node should reappear. Same with cut.
+3. Delete an edge and undo. The edge should reappear. Same with cut.
+4. Select and delete an edge and node combination and undo. The node and edge should reappear. Same with cut. **Issue #**.
 
-### Copy and Paste
-1. Copy a single node and paste it. A new node should reappear in the top left corner.
-2. Cut a single node and paste it. The node should appear in the top left corner.
-3. Copy and paste two nodes connected by an edge. A new identical group should reappear in the top left corner.
-4. Cut and paste two nodes connected by an edge. The group should reappear in the top left corner.
-
-### Package Containment
-1. Add a class to a package, move it around. **Issue #74**
