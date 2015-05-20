@@ -112,3 +112,9 @@
 3. Delete an edge and undo. The edge should reappear. Same with cut.
 4. Select and delete an edge and node combination and undo. The node and edge should reappear. Same with cut. **Issue #88**.
 
+### Copy and Paste
+1. Copy a single node and paste it. A new node should reappear in the top left corner.
+2. Cut a single node and paste it. The node should appear in the top left corner.
+3. Copy and paste two nodes connected by an edge. A new identical group should reappear in the top left corner.
+4. Cut and paste two nodes connected by an edge. The group should reappear in the top left corner.
+
