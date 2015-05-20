@@ -110,5 +110,5 @@
 1. Delete a note node and undo. The node should reappear. Same with cut. Same with note node.
 2. Delete a field node and undo. The node should reappear. Same with cut.
 3. Delete an edge and undo. The edge should reappear. Same with cut.
-4. Select and delete an edge and node combination and undo. The node and edge should reappear. Same with cut. **Issue #**.
+4. Select and delete an edge and node combination and undo. The node and edge should reappear. Same with cut. **Issue #88**.
 
