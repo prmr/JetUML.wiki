@@ -137,4 +137,4 @@
 1. Copy a single node and paste it. A new node should reappear in the top left corner.
 2. Cut a single node and paste it. The node should appear in the top left corner.
 3. Copy and paste two nodes connected by an edge. A new identical group should reappear in the top left corner.
-4. Cut and paste two nodes connected by an edge. The group should reappear in the top left corner.
+4. Cut and paste two nodes connected by an edge. Other connected edges should be removed. The group should reappear in the top left corner.
