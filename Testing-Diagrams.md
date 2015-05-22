@@ -121,7 +121,7 @@
 ## Use Case Diagram
 ### Basic Nodes and Edge Creation
 1. Create a node of each type with attributes.
-2. Attempt to create any edge with any other edge. They should all create edges except for node edges, which should only be possible to/from `NoteEdge`s. If an edge is drawn from a node to a `NoteNode`, the origin will be the origin node selected. If a `NoteEdge` is draw from a `NoteNode`, the end will be any point upon which the edge is released even if it is over a node. **Issue 89**
+2. Attempt to create any edge with any other edge. They should all create edges except for node edges, which should only be possible to/from `NoteEdge`s. If an edge is drawn from a node to a `NoteNode`, the origin will be the origin node selected. If a `NoteEdge` is draw from a `NoteNode`, the end will be any point upon which the edge is released even if it is over a node. 
 
 ### Node Movement
 1. Move an individual node of any type. 
