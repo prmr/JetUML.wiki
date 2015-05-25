@@ -1,7 +1,7 @@
 ## Class Diagram
 ### Basic Nodes and Edge Creation
 1. Create a `ClassNode`, `InterfaceNode`, `PackageNode`, 'NoteNode` with attributes for all fields.
-2. Attempt to create any edge with any other edge. They should all create edges except for node edges, which should only be possible to/from `NoteEdge`s. If an edge is drawn from a node to a `NoteNode`, the origin will be the origin node selected. If a `NoteEdge` is draw from a `NoteNode`, the end will be any point upon which the edge is released even if it is over a node. **Issue #79**.
+2. Attempt to create any edge with any other edge. They should all create edges except for node edges, which should only be possible to/from `NoteEdge`s. If an edge is drawn from a node to a `NoteNode`, the origin will be the origin node selected. If a `NoteEdge` is draw from a `NoteNode`, the end will be any point upon which the edge is released even if it is over a node. 
 
 ### Node Movement
 1. Move an individual node of any type. **Issue #80**.
@@ -64,7 +64,7 @@
 ## State Diagram
 ### Basic Nodes and Edge Creation
 1. Create a state diagram with two state nodes, one start node, one end node, and edges between all of these, including back-and-forth between two states. Label the edges.
-2. Attempt to connect any kind of state node with a note edge. This should transparently not work. **Issue #86**
+2. Attempt to connect any kind of state node with a note edge. This should transparently not work. 
 3. Create a note edge by starting from the note node. This should create point nodes everywhere including on top of existing nodes.
 4. Create a note edge by starting from state nodes. This should link the actual node, not create a point node. **Issue #87**.
 
