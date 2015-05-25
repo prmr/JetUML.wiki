@@ -4,7 +4,7 @@
 2. Attempt to create any edge with any other edge. They should all create edges except for node edges, which should only be possible to/from `NoteEdge`s. If an edge is drawn from a node to a `NoteNode`, the origin will be the origin node selected. If a `NoteEdge` is draw from a `NoteNode`, the end will be any point upon which the edge is released even if it is over a node. 
 
 ### Node Movement
-1. Move an individual node of any type. **Issue #80**.
+1. Move an individual node of any type. **Issue #74**.
 2. Move a section of nodes and edges. Everything should move in sync.
 3. Move a node connected to another node. The edge should redraw accordingly.
 
