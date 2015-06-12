@@ -12,6 +12,7 @@
 1. Delete a node and undo. The node should reappear. Same with cut.
 2. Delete an edge and undo. The node should reappear. Same with cut.
 3. Delete an edge and node combination and undo. The node and edge should reappear. Same with cut.
+4. Create two class nodes inside a package. Delete one. Undo. It should reappear inside the package. **Issue 92**
 
 ### Copy and Paste
 1. Copy a single node and paste it. A new node should reappear in the top left corner.
