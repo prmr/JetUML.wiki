@@ -87,7 +87,7 @@
 ## Object Diagram
 ### Basic Nodes and Edge Creation
 1. Create a `ObjectNode` and give it a name.
-2. Attempt to create a field edge anywhere except inside an object node. It does not work.
+2. Attempt to create a field node anywhere except inside an object node. It does not work.
 3. Create two field nodes inside an object node.
 4. Create another object node.
 5. Create a note node.
