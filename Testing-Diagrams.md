@@ -5,7 +5,7 @@
 
 ### Node Movement
 1. Move an individual node of any type. 
-2. Move a section of nodes and edges. Everything should move in sync.
+2. Move a selection of nodes and edges. Everything should move in sync.
 3. Move a node connected to another node. The edge should redraw accordingly.
 
 ### Deletion and Undo
