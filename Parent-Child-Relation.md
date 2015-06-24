@@ -5,8 +5,6 @@ This page documents the semantics of the parent-child relation in different diag
 - PackageNode -> ClassNode: If PackageNode contains ClassNode
 - PackageNode -> InterfaceNode: If PackageNode contains InterfaceNode 
 - PackageNode1 -> PackageNode2: If PackageNode1 contains PackageNode2
-- ClassNode -> PointNode: If the PointNode is associated with the class.
-- ClassNode -> InterfaceNode: If the PointNode is associated with the Interface
 
 ## Sequence Diagram
 
