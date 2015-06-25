@@ -9,6 +9,7 @@ This page documents the semantics of the parent-child relation in different diag
 ## Sequence Diagram
 
 - CallNode1 -> CallNode2: If CallNode1 calls CallNode2 either on the same object or across objects
+- CallNode -> ImplicitParameterNode: If CallNode creates ImplicitParameterNode
 
 ## State Diagram
 
