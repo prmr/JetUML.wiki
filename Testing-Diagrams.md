@@ -21,7 +21,10 @@
 4. Cut and paste two nodes connected by an edge. The group should reappear in the top left corner.
 
 ### Package Containment
-1. Add a class to a package, move it around. 
+1. Create a package node and add two classes and a package to it.
+2. Add a class to the inner package.
+3. Connect the inner nodes with edges.
+4. Cut the package and paste it. Copy and paste it.
 
 ## Sequence Diagram
 ### Basic Nodes and Edge Creation
