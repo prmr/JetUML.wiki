@@ -62,7 +62,7 @@
 ### Copy and Paste
 1. Copy a single implicit parameter node and paste it. A new node should reappear in the top left corner.
 2. Cut a single implicit parameter node node and paste it. The node should appear in the top left corner.
-3. Copy and paste an implicit parameter node with a call node. A new identical group should reappear in the top left corner. However, if only the implicit parameter node is selected and not the group, the call node disappear. Should it?
+3. Copy and paste an implicit parameter node with a call node. A new identical group should reappear in the top left corner. However, if only the implicit parameter node is selected and not the call node, the call node disappear. Should it?
 4. Copy and paste a sequence diagram graph. The whole thing reappears.
 
 ## State Diagram
