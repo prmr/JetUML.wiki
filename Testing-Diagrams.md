@@ -49,7 +49,7 @@
 1. Create two implicit parameter nodes with a call edge between them.
 2. Select each node one by one and try to move it. Implicit parameter nodes should only move right-left. The left call node should only move up-down. The right call node should not move. The edge should not move.
 3. Select the entire graph.
-4. Move right-to-left. The callnodes move down. This should not happen. **Issue #82**
+4. Move right-to-left. The callnodes move down. This should not happen.
 
 ### Deletion and Undo
 1. Delete a single implicit parameter node and undo. The node should reappear. Same with cut.
