@@ -58,7 +58,7 @@
 3. Delete a node in a call sequence. The target call node and all their children are deleted. Undo puts it back. Same with cut (doesn't work with a return edge, **Issue #83**).
 4. Delete a call node in the middle of a three-node call sequence. All incoming and outgoing edges are recursively removed. Undo puts everything back. Same with cut. 
 5. Delete a return edge. Put it back with undo. Same with cut.
-6. Delete a call node with both and incoming edge and a return edge. Undo. **Issue #84** the return edge is not put back.
+6. Delete a call node with both and incoming edge and a return edge. Undo. 
 
 ### Copy and Paste
 1. Copy a single implicit parameter node and paste it. A new node should reappear in the top left corner.
