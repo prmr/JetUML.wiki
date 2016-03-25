@@ -65,6 +65,7 @@
 2. Cut a single implicit parameter node node and paste it. The node should appear in the top left corner.
 3. Copy and paste an implicit parameter node with a call node. A new identical group should reappear in the top left corner.
 4. Copy and paste a sequence diagram graph. The whole thing reappears.
+5. Copy a partial graph that includes only call nodes and edges but not their implicit parameter nodes. Open a new empty sequence diagram, paste the selection. Nothing should be pasted.
 
 ## State Diagram
 ### Basic Nodes and Edge Creation
