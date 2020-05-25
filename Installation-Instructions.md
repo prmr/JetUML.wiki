@@ -46,3 +46,6 @@ To make it possible to execute JetUML by **double-clicking the jar file** (optio
 
 where `PATH_TO_JAVAW` is the path to the executable `javaw.exe`, normally found in the `bin` directory of the JDK root directory. `PATH_TO_JAVAFX_LIB` is the same value as for step 2.
 
+# Release 3.0 and Later
+
+* To build JetUML, it is necessary to [define a user library for JavaFX](https://openjfx.io/openjfx-docs/#IDE-Eclipse).
