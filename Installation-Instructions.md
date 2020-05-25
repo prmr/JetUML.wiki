@@ -51,3 +51,5 @@ where `PATH_TO_JAVAW` is the path to the executable `javaw.exe`, normally found 
 * To build JetUML, it is necessary to [define a user library for JavaFX](https://openjfx.io/openjfx-docs/#IDE-Eclipse).
 
 * Run the thin jar with the commands `java --module-path "%PATH_TO_FX%" --add-modules=javafx.controls,javafx.swing,java.desktop,java.prefs -jar JetUML-3.0.jar`
+
+* To [build a run-time image](https://openjfx.io/openjfx-docs/#IDE-Eclipse), use the command `jlink --module-path %FXMODS%;bin\jetuml --add-modules=jetuml --output image`
