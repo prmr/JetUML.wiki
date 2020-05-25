@@ -53,3 +53,7 @@ where `PATH_TO_JAVAW` is the path to the executable `javaw.exe`, normally found 
 * Run the thin jar with the commands `java --module-path "%PATH_TO_FX%" --add-modules=javafx.controls,javafx.swing,java.desktop,java.prefs -jar JetUML-3.0.jar`
 
 * To [build a run-time image](https://openjfx.io/openjfx-docs/#IDE-Eclipse), use the command `jlink --module-path %FXMODS%;bin\jetuml --add-modules=jetuml --output image` from the root of the git repo.
+
+* To run the image, do `image\bin\java -m jetuml/ca.mcgill.cs.jetuml.UMLEditor`. You can also create a desktop shortcut for this command.
+
+* Don't forget to move or delete the runtime image from the git repo.
