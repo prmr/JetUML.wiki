@@ -59,3 +59,9 @@ where `PATH_TO_JAVAW` is the path to the executable `javaw.exe`, normally found 
 * Don't forget to move or delete the runtime image from the git repo.
 
 # jpackage command
+
+On Windows run this from the git repo root (where `FXMODS` points to the JavaFX mods directory)
+
+```
+jpackage --module-path %FXMODS%;bin\jetuml --add-modules jetuml --module jetuml/ca.mcgill.cs.jetuml.JetUML
+```
