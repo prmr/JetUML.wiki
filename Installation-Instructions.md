@@ -57,3 +57,5 @@ where `PATH_TO_JAVAW` is the path to the executable `javaw.exe`, normally found 
 * To run the image, do `image\bin\java -m jetuml/ca.mcgill.cs.jetuml.UMLEditor`. You can also create a desktop shortcut for this command.
 
 * Don't forget to move or delete the runtime image from the git repo.
+
+# jpackage command
