@@ -60,7 +60,9 @@ where `PATH_TO_JAVAW` is the path to the executable `javaw.exe`, normally found 
 
 # jpackage command
 
-On Windows run this from the git repo root (where `FXMODS` points to the JavaFX mods directory)
+On Windows run this from the git repo root (where `FXMODS` points to the JavaFX mods directory
+
+Here is the [jpackage documentation](https://docs.oracle.com/en/java/javase/14/docs/specs/man/jpackage.html)
 
 ```
 jpackage --module-path %FXMODS%;bin\jetuml --add-modules jetuml --module jetuml/ca.mcgill.cs.jetuml.JetUML --app-version 3.0 --icon docs\JetUML.ico --win-shortcut --win-dir-chooser
