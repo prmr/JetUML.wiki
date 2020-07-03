@@ -1,4 +1,8 @@
+## Building the application in Eclipse
+
 * To build JetUML in Eclipse, it is necessary to [define a user library for JavaFX](https://openjfx.io/openjfx-docs/#IDE-Eclipse).
+
+* To run the application, ensure that the option 
 
 * Run the thin jar with the commands `java --module-path "%PATH_TO_FX%" --add-modules=javafx.controls,javafx.swing,java.desktop,java.prefs -jar JetUML-3.0.jar`
 
