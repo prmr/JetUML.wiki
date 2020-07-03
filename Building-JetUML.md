@@ -6,15 +6,26 @@
 
 * To run the thin jar from the command line, use `java --module-path "%PATH_TO_FX%" --add-modules=javafx.controls,javafx.swing,java.desktop,java.prefs -jar JetUML-3.0.jar`
 
-# jpackage command
+## Packaging the application
 
-On Windows run this from the git repo root (where `FXMODS` points to the JavaFX mods directory
+Starting with Release 3.0 JetUML needs to be packaged as a self-contained application for Windows, Mac, and Linux. This is done with the [jpackage tool](https://docs.oracle.com/en/java/javase/14/docs/specs/man/jpackage.html) distributed with OpenJDK.
 
-Here is the [jpackage documentation](https://docs.oracle.com/en/java/javase/14/docs/specs/man/jpackage.html)
+### Windows
+
+Run this from the git repo root (where `FXMODS` points to the JavaFX mods directory)
 
 ```
 jpackage --module-path %FXMODS%;bin\jetuml --add-modules jetuml --module jetuml/ca.mcgill.cs.jetuml.JetUML --app-version 3.0 --icon docs\JetUML.ico --win-shortcut --win-dir-chooser
 ```
+
+### Mac
+
+*To be completed*
+
+## Linux
+
+*To be completed*
+
 ## Runtime image
 
 Normally it is not necessary to create a run-time image separately from the one created through the jpackage tool. However, if for any reason one is needed, here is how to create it:
