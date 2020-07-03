@@ -2,4 +2,4 @@
 
 [[Copyright Notice]]
 
-[[Installation Instructions]]
+[[Building JetUML]]
