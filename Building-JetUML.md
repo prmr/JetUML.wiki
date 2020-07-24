@@ -24,7 +24,33 @@ jpackage --module-path %FXMODS%;bin\jetuml --add-modules jetuml --module jetuml/
 
 ## Linux
 
-*To be completed*
+After compiling the project, run this from the git repo root (where FXMODS points to the JavaFX mods directory) 
+
+``` 
+jpackage --module-path %FXMODS%:bin/jetuml --add-modules jetuml --module jetuml/ca.mcgill.cs.jetuml.JetUML --app-version 3.0 --icon docs/JetUML.ico 
+```
+
+To build JetUML from the command line, after downloading the necessary JUnit 5 dependencies and placing them into a `junit` folder at the root of the git repo, run the following: 
+
+``` 
+rm -rf bin 
+mkdir bin 
+cp -r icons/** bin/jetuml/ 
+find . -name "*.java" > files.txt 
+javac -cp test:src -p %FXMODS%:junit --add-modules javafx.controls,javafx.swing -d bin/jetuml @files.txt 
+cd src/ 
+cp --parent `find -name "*.css"` ../bin/jetuml 
+cp --parent `find -name "*.properties"` ../bin/jetuml 
+cd ../test/ 
+cp --parent `find -name "*.properties"` ../bin/jetuml cd .. 
+``` 
+
+To test that the files were correctly compiled, run the following: 
+
+``` 
+java -p %FXMODS%:bin/jetuml --add-modules javafx.controls,javafx.swing,jetuml ca.mcgill.cs.jetuml.JetUML 
+```
+
 
 ## Runtime image
 
